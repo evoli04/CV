@@ -1,0 +1,22 @@
+[
+  {
+    "role": "Stajyer Yazılım Geliştirici",
+    "organisation": "BTK Akademi",
+    "startDate": "2023",
+    "endDate": "2024",
+    "experiences": [
+      "React ile web uygulamaları geliştirdim",
+      "API entegrasyonu yaptım"
+    ]
+  },
+  {
+    "role": "Frontend Developer",
+    "organisation": "Örnek Şirket",
+    "startDate": "2022",
+    "endDate": "2023",
+    "experiences": [
+      "Kullanıcı arayüzleri geliştirdim",
+      "React projelerinde yer aldım"
+    ]
+  }
+]

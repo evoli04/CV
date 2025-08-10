@@ -1,0 +1,51 @@
+[
+  {
+    "title": "takistir",
+    "imageSrc": "projects/takistir.png",
+    "description": "Bu proje yaptığım ilk proje.html,css ve javascript kullanrak ve github ile yayınladığım bir websitesi.",
+    "skills": [
+      "html",
+      "css",
+      "javascript"
+    ],
+    "demo": "https://www.example.com",
+    "source": "https://www.github.com"
+  },
+  {
+    "title": "KEDILERIN-DANSI-",
+    "imageSrc": "projects/kedi.png",
+    "description": "BTK akademide mobil oyun geliştirme atölyesinde yaptığım proje.Unity ile yaptık.",
+    "skills": [
+      "Unity ",
+      "C#"
+    ],
+    "demo": "https://www.example.com",
+    "source": "https://www.github.com"
+  },
+  {
+    "title": "Call-Center",
+    "imageSrc": "projects/callcenter.png",
+    "description": "BTK' da yapmış olduğum stajda ekipçe geliştirdiğimiz call-center projesi.",
+    "skills": [
+      "React",
+      "Node",
+      "Vite",
+      "API"
+    ],
+    "demo": "https://www.example.com",
+    "source": "https://www.github.com"
+  },
+  {
+    "title": "Nodora",
+    "imageSrc": "projects/Nodora.png",
+    "description": "BTK' da yapmış olduğum stajda ekipçe geliştirdiğimiz trello benzeri  web sitesi projesi.",
+    "skills": [
+      "Javaspring",
+      "Postgresql",
+      "React",
+      "Node"
+    ],
+    "demo": "https://www.example.com",
+    "source": "https://www.github.com"
+  }
+]
