@@ -1,0 +1,47 @@
+[
+  {
+    "title": "takistir",
+    "imageSrc": "projects/takistir.png",
+    "description": "Bu proje yaptığım ilk proje.html,css ve javascript kullanrak ve github ile yayınladığım bir websitesi.",
+    "skills": [
+      "html",
+      "css",
+      "javascript"
+    ],
+    "source": "https://github.com/evoli04/takistir.github.io"
+  },
+  {
+    "title": "KEDILERIN-DANSI-",
+    "imageSrc": "projects/kedi.png",
+    "description": "BTK akademide mobil oyun geliştirme atölyesinde yaptığım proje.Unity ile yaptık.",
+    "skills": [
+      "Unity ",
+      "C#"
+    ],
+    "source": "https://github.com/evoli04/KEDILERIN-DANSI-"
+  },
+  {
+    "title": "Call-Center",
+    "imageSrc": "projects/callcenter.png",
+    "description": "BTK' da yapmış olduğum stajda ekipçe geliştirdiğimiz call-center projesi.",
+    "skills": [
+      "React",
+      "Node",
+      "Vite",
+      "API"
+    ],
+    "source": "https://github.com/MertP06/CALL-CENTER-FRONT-END"
+  },
+  {
+    "title": "Nodora",
+    "imageSrc": "projects/Nodora.png",
+    "description": "BTK' da yapmış olduğum stajda ekipçe geliştirdiğimiz trello benzeri  web sitesi projesi.",
+    "skills": [
+      "Javaspring",
+      "Postgresql",
+      "React",
+      "Node"
+    ],
+    "source": "https://github.com/evoli04/FRONT"
+  }
+]
